@@ -1,0 +1,1 @@
+MANDATHUM v2. Subir el contenido de esta carpeta a GitHub Pages. Enlaces heredados de v1, pendientes de verificación. Arte de portal provisional para REVELATIO. Retratos recortados de referencias originales. Sin servicios externos de pago. No publicado.
